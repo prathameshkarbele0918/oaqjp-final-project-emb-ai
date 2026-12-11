@@ -1,5 +1,4 @@
-# Emotion Detector
-
+# Final project
 Final project: an AI-based web application that detects emotions in text
 using the Watson NLP library, packaged as `EmotionDetection` and served with Flask.
 
